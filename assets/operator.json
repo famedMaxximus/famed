@@ -1,0 +1,56 @@
+{
+  "_comment": "Everything shown on the HUD that is about you. Edit, then run: python scripts/build_scan_hud.py  (needs numpy, scipy, segno). Attribute values are self-rated 0-100 - only 'Penetration Testing' (88) and 'Intelligence Analysis' (95, from your Threat Intelligence rating) came from your earlier ratings; the rest are placeholders to adjust.",
+  "name": "Thabiso Thelingoane",
+  "role": "Cyber Security Intelligence Analyst · Machine Learning",
+  "tagline": "Applied Intelligence for a Complex World",
+  "linkedin": "https://www.linkedin.com/in/thabiso-thelingoane-6095a82a4/",
+  "attributes": [
+    { "label": "Penetration Testing",   "value": 88 },
+    { "label": "Ethical Hacking",       "value": 88 },
+    { "label": "Applied Math",          "value": 85 },
+    { "label": "Intelligence Analysis", "value": 95 },
+    { "label": "Critical Thinking",     "value": 90 },
+    { "label": "Leadership",            "value": 85 }
+  ],
+  "typing": { "wpm": 70, "accuracy": 95 },
+  "languages": ["Sesotho", "English", "Chinese"],
+  "interests": ["Chess", "CTFs", "Kaggle"],
+  "awards": [
+    { "title": "ICC 2025 FINALS",  "sub": "Tokyo · 7th globally · Team Africa", "toast": "ICC 2025 · 7TH GLOBALLY" },
+    { "title": "#1 TRYHACKME",     "sub": "Lesotho · all-time rank",            "toast": "#1 TRYHACKME LESOTHO" },
+    { "title": "HACKATHON 2026",   "sub": "2nd overall · 1st Social Eng.",      "toast": "HACKATHON 2026 · 2ND OVERALL" },
+    { "title": "HACKATHON · 1ST",  "sub": "Internet Society · 2024 (2nd in 2025)", "toast": "HACKATHON 1ST · 2024" }
+  ],
+  "certs": ["CompTIA PenTest+", "Certified Cyber Core Associate", "ML Specialization · Stanford"],
+  "education": [
+    { "title": "BSc Computer Science",          "sub": "University of the People · GPA 3.6" },
+    { "title": "BSc Math & Computer Science",   "sub": "National University of Lesotho" }
+  ],
+  "timeline": [
+    { "when": "2023",     "what": "TRYHACKME" },
+    { "when": "2024",     "what": "HACKATHON 1ST" },
+    { "when": "JUN 2025", "what": "GOV INTERNSHIP" },
+    { "when": "2025",     "what": "HACKATHON 2ND" },
+    { "when": "AUG 2025", "what": "AFRICC" },
+    { "when": "2025",     "what": "ICC · TOKYO" },
+    { "when": "JUN 2026", "what": "T.R.A.N" },
+    { "when": "JUL 2026", "what": "NUL CYBERSQUAD" },
+    { "when": "AUG 2026", "what": "FAMED LABS" },
+    { "when": "NOV 2026", "what": "LCA HACKATHON 2ND" }
+  ],
+  "dossier": {
+    "alias": "famedMaxximus · famed_maxximus",
+    "base": "Maseru, Lesotho",
+    "status": "Active · Founder & CEO",
+    "source": "Self-reported · open source",
+    "affiliations": "Famed Labs · NUL CyberSquad · T.R.A.N · AFRICC"
+  },
+  "roles": [
+    "FOUNDER & CEO · FAMED LABS",
+    "PRESIDENT · NUL CYBERSQUAD",
+    "CYBER CORE ASSOCIATE · T.R.A.N",
+    "CTF PLAYER · AFRICC"
+  ],
+  "location": { "label": "MASERU, LS", "coords": "29.31°S  27.48°E" },
+  "morse": "FAMED"
+}

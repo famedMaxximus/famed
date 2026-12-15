@@ -1,0 +1,17 @@
+{
+  "_comment": "Columns of the stack panel. Edit freely, then run: python scripts/build_assets.py. ML tools are placeholders - delete any you do not use.",
+  "columns": [
+    { "title": "intelligence & security", "color": "intel", "groups": [
+      { "name": "tradecraft", "items": ["Threat Intelligence", "OSINT", "Incident Response", "Pen Testing", "Vulnerability Assessment", "Network Analysis", "SIEM / Log Analysis", "Active Directory"] },
+      { "name": "tools", "items": ["Nmap", "Burp", "Nuclei", "Metasploit", "Volatility", "Wireshark", "Autopsy"] }
+    ]},
+    { "title": "shared core", "color": "core", "groups": [
+      { "name": "languages", "items": ["Python", "Bash", "PowerShell", "C / C++", "Go", "Rust", "SQL"] },
+      { "name": "platforms", "items": ["Linux", "Windows", "Docker", "Git", "GitHub", "VS Code"] }
+    ]},
+    { "title": "machine learning", "color": "ml", "groups": [
+      { "name": "libraries", "items": ["NumPy", "pandas", "scikit-learn", "TensorFlow", "Jupyter"] },
+      { "name": "practice", "items": ["Kaggle challenges", "Stanford ML Specialization", "Math & Statistics"] }
+    ]}
+  ]
+}

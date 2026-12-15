@@ -1,0 +1,15 @@
+{
+  "title": "intelligence",
+  "_comment": "Self-rated 0-100. 'Intel Reporting' is a placeholder value - adjust it. Edit, then run: python scripts/build_assets.py",
+  "axes": [
+    { "label": "Threat Intelligence",       "value": 95 },
+    { "label": "OSINT",                     "value": 92 },
+    { "label": "Intel Reporting",           "value": 88 },
+    { "label": "Incident Response",         "value": 85 },
+    { "label": "SIEM / Log Analysis",       "value": 85 },
+    { "label": "Network Traffic Analysis",  "value": 87 },
+    { "label": "Active Directory Security", "value": 83 },
+    { "label": "Penetration Testing",       "value": 88 },
+    { "label": "Vulnerability Assessment",  "value": 90 }
+  ]
+}

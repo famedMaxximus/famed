@@ -1,0 +1,35 @@
+{
+  "title": "machine learning",
+  "_comment": "Self-rated 0-100. Every value here is a placeholder - adjust to what is honest for you. 'bridge' marks the axis where intelligence and ML meet.",
+  "axes": [
+    {
+      "label": "Math & Statistics",
+      "value": 80
+    },
+    {
+      "label": "Classical ML",
+      "value": 70
+    },
+    {
+      "label": "Deep Learning",
+      "value": 60
+    },
+    {
+      "label": "NLP & LLMs",
+      "value": 55
+    },
+    {
+      "label": "Data Engineering",
+      "value": 70
+    },
+    {
+      "label": "MLOps & Deployment",
+      "value": 45
+    },
+    {
+      "label": "Security ML",
+      "value": 60,
+      "bridge": true
+    }
+  ]
+}
